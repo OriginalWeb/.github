@@ -4,7 +4,7 @@ Small developer tools that run locally in a browser. Download a tool once and us
 
 ## Developer tools
 
-**Try online** · [JSON formatter & validator](https://originalweb.github.io/browser-tools/json-formatter/)
+[**Browse all 20 tools**](https://originalweb.github.io/) · [JSON formatter & validator](https://originalweb.github.io/json-formatter/)
 
 [JSON tools](https://github.com/OriginalWeb/json-tools) lets you check syntax and format a payload before you compare it with an API response.
 
